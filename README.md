@@ -1,6 +1,5 @@
 # Epi207: Reproducibility in Epidemiologic Research
 ---------
-
 # Project 4: Revising Project 2 Based on Peer Feedback
 
 ## Project Description
