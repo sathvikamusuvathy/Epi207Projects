@@ -1,5 +1,23 @@
 # Epi207: Reproducibility in Epidemiologic Research
 ---------
+
+# Project 4: Revising Project 2 Based on Peer Feedback
+
+## Project Description
+We revised Project 2 to make it easier to reproduce, using code review feedback from Group 1. Most of the changes clarify our analytic decisions and make sure our documentation matches our code.
+
+## Revisions Made
+- **Variable recoding:** The methods now explain how race/ethnicity (RACEDF_P1), educational attainment (AHEDC_P1), ACEs (ACE_A), and occupation (OCCMAIN2) were collapsed to address small cell sizes. Each new value label is listed next to its original CHIS variable name.
+- **Occupation:** We documented how respondents who were not working, and those with missing occupation (refused, not ascertained, or uncodable), were handled.
+- **Exposure cutoff:** We explained why we split income at 200% FPL instead of the standard 100% FPL: 200% FPL is California's benchmark for basic-needs vulnerability.
+- **Survey year:** We explained why we adjusted for survey year. Product uptake changed over time, and measured poverty status can also shift across years.
+- **Variable name fix:** The psychological distress variable (DSTRS30) in the methods now matches the name used in the code.
+- **Codebook:** We added the derived primary outcome variable and a column marking each variable as derived (recoded) or raw (from CHIS).
+
+## Project Outputs
+- Updated methods section and introduction summarizing the revisions
+- Updated codebook
+
 # Project 2: Low Income and Non-Cigarette Tobacco/Nicotine Product Use Among California Young Adults
 
 ## Research Question: 
@@ -11,7 +29,6 @@ Among California adults aged 18–29, is low household income (<200% of the fede
 - Table 1: Characteristics of California adults aged 18–29 by household income relative to the federal poverty level, CHIS 2021–2025
 - Table 2: Crude and adjusted odds ratios for the association between low household income and current non-cigarette tobacco/nicotine product use
 - DAG: Directed acyclic graph used to identify the adjustment set
-
 
 # Project 1: Reproducing Published CHIS Findings
 Project description: We reproduced findings from the paper "Soda Consumption and Hospital Admissions among Californian Adults with Asthma" (Cisneros et al., 2017). This paper used CHIS data from 2011 and 2012. 
